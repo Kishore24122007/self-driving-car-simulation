@@ -1,0 +1,15 @@
+﻿__pycache__/
+*.py[cod]
+*.so
+.env
+.venv
+venv/
+env/
+*.egg-info/
+dist/
+build/
+*.log
+*.db
+*.sqlite3
+smartcane_env/
+scan_history.xlsx
